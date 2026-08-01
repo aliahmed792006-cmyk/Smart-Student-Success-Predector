@@ -1,0 +1,14 @@
+{
+  "mae": 4.589,
+  "r2": 0.618,
+  "epochs_trained": 129,
+  "features": [
+    "study_hours_per_week",
+    "attendance_rate",
+    "assignments_completed_pct",
+    "previous_gpa",
+    "participation_score",
+    "sleep_hours",
+    "extracurricular_hours"
+  ]
+}
